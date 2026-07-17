@@ -1,0 +1,40 @@
+name: text_to_speech_plus
+description: A modern Flutter plugin for Text-to-Speech (TTS) capabilities across Android, iOS, Web, Windows, and macOS.
+version: 1.0.0
+homepage: https://github.com/shirsh94/text_to_speech_plus
+repository: https://github.com/shirsh94/text_to_speech_plus
+issue_tracker: https://github.com/shirsh94/text_to_speech_plus/issues
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.shirsh.text_to_speech_plus
+        pluginClass: TextToSpeechPlusPlugin
+      ios:
+        pluginClass: TextToSpeechPlusPlugin
+      macos:
+        pluginClass: TextToSpeechPlusPlugin
+      windows:
+        pluginClass: TextToSpeechPlusPlugin
+        supportedVariants:
+          - uwp
+          - win32
+      web:
+        pluginClass: TextToSpeechPlusPlugin
+        fileName: text_to_speech_plus_web.dart
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: ^3.0.0
